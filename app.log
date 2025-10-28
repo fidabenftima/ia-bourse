@@ -1,0 +1,113 @@
+2025-10-26 04:18:00,465 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_041800.json
+2025-10-26 04:21:31,974 - extractors.pdf_extractor - INFO - Starting extraction: data/input/attijari_bank_efd311220.pdf
+2025-10-26 04:21:32,091 - extractors.pdf_extractor - INFO - Extraction complete: 165,765 chars, 66 pages
+2025-10-26 04:21:32,091 - extractors.pdf_extractor - INFO - Found: 0 assets, 0 liabilities
+2025-10-26 04:21:32,103 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-26 04:21:32,105 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-26 04:21:32,106 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-26 04:21:32,108 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-26 04:21:32,109 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-26 04:21:32,111 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-26 04:21:32,112 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-26 04:21:32,114 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_042132.json
+2025-10-26 04:21:42,378 - extractors.pdf_extractor - INFO - Starting extraction: data/input/attijari_bank_efd311220.pdf
+2025-10-26 04:21:42,462 - extractors.pdf_extractor - INFO - Extraction complete: 165,765 chars, 66 pages
+2025-10-26 04:21:42,462 - extractors.pdf_extractor - INFO - Found: 0 assets, 0 liabilities
+2025-10-26 04:21:42,467 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-26 04:21:42,469 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-26 04:21:42,469 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-26 04:21:42,470 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-26 04:21:42,472 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-26 04:21:42,473 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-26 04:21:42,474 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-26 04:21:42,487 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_042142.json
+2025-10-26 04:22:34,700 - extractors.pdf_extractor - INFO - Starting extraction: data/input/attijari_bank_efd311220.pdf
+2025-10-26 04:22:34,781 - extractors.pdf_extractor - INFO - Extraction complete: 165,765 chars, 66 pages
+2025-10-26 04:22:34,781 - extractors.pdf_extractor - INFO - Found: 0 assets, 0 liabilities
+2025-10-26 04:22:34,786 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-26 04:22:34,787 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-26 04:22:34,788 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-26 04:22:34,789 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-26 04:22:34,790 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-26 04:22:34,791 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-26 04:22:34,792 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-26 04:22:34,795 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_042234.json
+2025-10-26 15:53:05,279 - __main__ - ERROR - PDF extractor error: invalid syntax (pdf_extractor.py, line 279)
+2025-10-26 15:53:08,719 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_155308.json
+2025-10-26 16:04:18,517 - extractors.pdf_extractor - INFO - Starting extraction: data/input/attijari_bank_efd311220.pdf
+2025-10-26 16:04:18,802 - extractors.pdf_extractor - INFO - Years: N=2020, N-1=2019
+2025-10-26 16:04:18,804 - extractors.pdf_extractor - INFO - Extracted 0 assets, 0 liabilities
+2025-10-26 16:04:18,806 - extractors.pdf_extractor - INFO - Extracted 0 products, 0 charges
+2025-10-26 16:04:18,806 - extractors.pdf_extractor - INFO - Extracted: 165765 chars, 66 pages
+2025-10-26 16:04:18,806 - extractors.pdf_extractor - INFO - Assets: 0, Liabilities: 0
+2025-10-26 16:04:18,807 - extractors.pdf_extractor - INFO - Total Assets: 0 KDT
+2025-10-26 16:04:18,823 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-26 16:04:18,828 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-26 16:04:18,833 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-26 16:04:18,838 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-26 16:04:18,840 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-26 16:04:18,842 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-26 16:04:18,844 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-26 16:04:18,851 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_160418.json
+2025-10-26 16:14:42,377 - __main__ - ERROR - PDF extractor error: cannot import name 'CompletePDFExtractor' from 'extractors.pdf_extractor' (C:\Users\Fida Ben Ftima\Desktop\Nouveau dossier (4)\extractors\pdf_extractor.py)
+2025-10-26 16:14:42,813 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_161442.json
+2025-10-26 16:15:47,459 - __main__ - ERROR - PDF extractor error: cannot import name 'CompletePDFExtractor' from 'extractors.pdf_extractor' (C:\Users\Fida Ben Ftima\Desktop\Nouveau dossier (4)\extractors\pdf_extractor.py)
+2025-10-26 16:15:48,043 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_161548.json
+2025-10-26 16:24:06,704 - __main__ - ERROR - PDF extractor error: cannot import name 'CompletePDFExtractor' from 'extractors.pdf_extractor' (C:\Users\Fida Ben Ftima\Desktop\Nouveau dossier (4)\extractors\pdf_extractor.py)
+2025-10-26 16:24:07,007 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_162407.json
+2025-10-26 16:25:09,720 - __main__ - ERROR - PDF extractor error: cannot import name 'CompletePDFExtractor' from 'extractors.pdf_extractor' (C:\Users\Fida Ben Ftima\Desktop\Nouveau dossier (4)\extractors\pdf_extractor.py)
+2025-10-26 16:25:10,346 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_162510.json
+2025-10-26 23:35:35,800 - __main__ - ERROR - PDF extractor error: cannot import name 'CompletePDFExtractor' from 'extractors.pdf_extractor' (C:\Users\Fida Ben Ftima\Desktop\Nouveau dossier (4)\extractors\pdf_extractor.py)
+2025-10-26 23:35:37,558 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251026_233537.json
+2025-10-27 13:09:44,989 - __main__ - ERROR - PDF extractor error: cannot import name 'CompletePDFExtractor' from 'extractors.pdf_extractor' (C:\Users\Fida Ben Ftima\Desktop\Nouveau dossier (4)\extractors\pdf_extractor.py)
+2025-10-27 13:09:48,905 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251027_130948.json
+2025-10-27 13:14:05,355 - extractors.pdf_extractor - INFO - Extracting: data/input/attijari_bank_efd311220.pdf
+2025-10-27 13:14:05,740 - extractors.pdf_extractor - INFO - Extracted: 165765 chars
+2025-10-27 13:14:05,741 - extractors.pdf_extractor - INFO - Assets: 0
+2025-10-27 13:14:05,741 - extractors.pdf_extractor - INFO - Liabilities: 0
+2025-10-27 13:14:05,763 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-27 13:14:05,768 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-27 13:14:05,771 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-27 13:14:05,775 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-27 13:14:05,780 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-27 13:14:05,784 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-27 13:14:05,788 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-27 13:14:05,798 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251027_131405.json
+2025-10-27 13:20:21,418 - __main__ - ERROR - PDF extractor error: cannot import name 'CompletePDFExtractor' from 'extractors.pdf_extractor' (C:\Users\Fida Ben Ftima\Desktop\Nouveau dossier (4)\extractors\pdf_extractor.py)
+2025-10-27 13:20:21,854 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251027_132021.json
+2025-10-27 13:25:32,370 - extractors.pdf_extractor - INFO - Extracting: data/input/attijari_bank_efd311220.pdf
+2025-10-27 13:25:32,495 - extractors.pdf_extractor - INFO - Extracted: 165765 chars
+2025-10-27 13:25:32,495 - extractors.pdf_extractor - INFO - Assets: 0
+2025-10-27 13:25:32,495 - extractors.pdf_extractor - INFO - Liabilities: 0
+2025-10-27 13:25:32,503 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-27 13:25:32,505 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-27 13:25:32,507 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-27 13:25:32,508 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-27 13:25:32,510 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-27 13:25:32,512 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-27 13:25:32,514 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-27 13:25:32,519 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251027_132532.json
+2025-10-27 13:27:46,511 - extractors.pdf_extractor - INFO - Extracting: data/input/attijari_bank_efd311220.pdf
+2025-10-27 13:27:46,637 - extractors.pdf_extractor - INFO - Extracted: 165765 chars
+2025-10-27 13:27:46,637 - extractors.pdf_extractor - INFO - Assets: 0
+2025-10-27 13:27:46,637 - extractors.pdf_extractor - INFO - Liabilities: 0
+2025-10-27 13:27:46,644 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-27 13:27:46,648 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-27 13:27:46,649 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-27 13:27:46,651 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-27 13:27:46,652 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-27 13:27:46,654 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-27 13:27:46,655 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-27 13:27:46,662 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251027_132746.json
+2025-10-27 13:28:05,118 - extractors.pdf_extractor - INFO - Extracting: data/input/attijari_bank_efd311220.pdf
+2025-10-27 13:28:05,232 - extractors.pdf_extractor - INFO - Extracted: 165765 chars
+2025-10-27 13:28:05,232 - extractors.pdf_extractor - INFO - Assets: 0
+2025-10-27 13:28:05,232 - extractors.pdf_extractor - INFO - Liabilities: 0
+2025-10-27 13:28:05,240 - validators.data_validator - INFO -  [SUCCESS] Validation réussie
+2025-10-27 13:28:05,243 - validators.data_validator - INFO -    - Banque: Attijari Bank
+2025-10-27 13:28:05,244 - validators.data_validator - INFO -    - Exercice: 2020
+2025-10-27 13:28:05,246 - validators.data_validator - INFO -    - Total Actif: 0 KDT
+2025-10-27 13:28:05,248 - validators.data_validator - INFO -    - Postes Actif: 0
+2025-10-27 13:28:05,250 - validators.data_validator - INFO -    - Postes Passif: 0
+2025-10-27 13:28:05,252 - validators.data_validator - INFO -    - Résultat Net: 0 KDT
+2025-10-27 13:28:05,259 - __main__ - INFO - Results saved to: data\output\json\attijari_bank_efd311220_20251027_132805.json
